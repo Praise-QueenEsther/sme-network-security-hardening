@@ -1,6 +1,8 @@
 # SME Network Security Hardening & Vulnerability Assessment Playbooks
 
-A collection of practical, vendor-neutral and enterprise security hardening checklists, access-control baselines, and network diagnostic workflows designed to help small and medium-sized enterprises (SMEs) prevent common cyberattacks.
+A collection of practical, vendor-neutral, and enterprise security hardening checklists, access-control baselines, and network diagnostic workflows designed to help small and medium-sized enterprises (SMEs) prevent common cyberattacks.
+
+> **Field Engineering Context:** Distilled from hands-on enterprise network security deployments, access-governance rollouts, and vulnerability/traffic audits conducted across financial, healthcare, and corporate environments in Nigeria (fully anonymized to protect client confidentiality).
 
 ## 🛡️ SME Defense-in-Depth Architecture
 
