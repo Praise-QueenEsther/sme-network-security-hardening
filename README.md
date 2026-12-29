@@ -40,5 +40,15 @@ A collection of practical, vendor-neutral and enterprise security hardening chec
 - Packet & Traffic Analysis (`Wireshark` & `NetFlow Analyzer`): Inspecting anomalous east-west traffic, DNS tunneling indicators, and bandwidth bottlenecks.
 - Wireless & Throughput Auditing (`Acrylic Wi-Fi` & `iPerf`): Detecting rogue access points, verifying WPA2/WPA3 encryption standards, and validating link performance across branch networks.
 
-## 🌍 Why This Matters
+## Why This Matters
 Many growing organizations in developing economies digitize rapidly without dedicated internal SOC teams. These playbooks translate enterprise security engineering into clear, repeatable steps that reduce ransomware and social-engineering exposure without prohibitive overhead.
+
+## Hardening Configuration Previews
+
+### 1. Network Zone & Interface Segmentation (`LAN1` Baseline)
+![Firewall LAN Zone Configuration](firewall-lan-zone-config.png)
+
+### 2. Controlled Inbound Traffic & DMZ Isolation (`WAN` to `DMZ-ZONE` NAT Policy)
+![Firewall DMZ NAT Isolation](firewall-dmz-nat-isolation.png)
+
+
